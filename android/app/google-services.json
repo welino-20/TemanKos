@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "964420704668",
+    "project_id": "temankos-23116",
+    "storage_bucket": "temankos-23116.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964420704668:android:ec2b6ebbe880df2fa6d059",
+        "android_client_info": {
+          "package_name": "com.example.temankos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964420704668-95lc9ggb0l5b32i8qcdl5vffje900bg7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.temankos",
+            "certificate_hash": "fd3ac8c5c09bfa62bb935a878e3199d61d1e144a"
+          }
+        },
+        {
+          "client_id": "964420704668-fpja6j1k781efar3v7h8585t59h6pfvu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqGJMbvJ3XRdcTHdFu-oNq3e7VUCxLFpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964420704668-fpja6j1k781efar3v7h8585t59h6pfvu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
